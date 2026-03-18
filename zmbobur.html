@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zahiriddin Muhammad Bobur | Shoh va Shoir</title>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --imperial-gold: #c5a059;
+            --royal-brown: #2c1810;
+            --garden-green: #143621;
+            --text-silk: #f4f4f4;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--royal-brown);
+            color: var(--text-silk);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.8;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Section */
+        header {
+            height: 80vh;
+            background: linear-gradient(rgba(44, 24, 16, 0.8), rgba(44, 24, 16, 0.9)), 
+                        url('https://images.unsplash.com');
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 5px solid var(--imperial-gold);
+        }
+
+        header h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 5rem;
+            color: var(--imperial-gold);
+            text-shadow: 3px 3px 20px rgba(0,0,0,0.5);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: #bdc3c7;
+            margin-top: 15px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 0 30px;
+        }
+
+        /* Info Row */
+        .info-row {
+            display: flex;
+            align-items: center;
+            gap: 70px;
+            margin-bottom: 150px;
+        }
+
+        .info-row:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .info-text {
+            flex: 1.2;
+        }
+
+        .info-text h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--imperial-gold);
+            margin-bottom: 25px;
+            border-left: 5px solid var(--garden-green);
+            padding-left: 20px;
+        }
+
+        .info-text p {
+            font-size: 1.2rem;
+            text-align: justify;
+            color: #d1d5db;
+        }
+
+        .info-text b { color: #fff; border-bottom: 1px solid var(--imperial-gold); }
+
+        .info-image {
+            flex: 1;
+        }
+
+        .info-image img {
+            width: 100%;
+            height: 550px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 2px solid var(--imperial-gold);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+            transition: 0.5s ease;
+        }
+
+        .info-image:hover img {
+            transform: scale(1.03);
+            box-shadow: 0 30px 60px rgba(197, 160, 89, 0.3);
+        }
+
+        /* Poetry Box */
+        .poetry-banner {
+            background: var(--garden-green);
+            padding: 60px;
+            border-radius: 50px 0 50px 0;
+            text-align: center;
+            margin: 100px 0;
+            border: 1px solid var(--imperial-gold);
+        }
+
+        .poetry-banner h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-style: italic;
+            color: var(--imperial-gold);
+            line-height: 2.2;
+        }
+
+        footer {
+            text-align: center;
+            padding: 80px;
+            background: #1a0f0a;
+            color: var(--imperial-gold);
+            font-family: 'Cinzel', serif;
+            letter-spacing: 4px;
+            border-top: 1px solid var(--imperial-gold);
+        }
+
+        @media (max-width: 1000px) {
+            .info-row, .info-row:nth-child(even) { flex-direction: column; text-align: center; gap: 40px; }
+            header h1 { font-size: 2.8rem; }
+            .info-image img { height: 350px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Z.M. BOBUR</h1>
+        <p>Sarkarda, Shoir va Davlat Arbobi</p>
+    </header>
+
+    <div class="container">
+<div class="pro-container">
+    <a href="index.html" class="elite-btn">
+        <div class="btn-bg"></div>
+        <span class="btn-icon">🏛️</span>
+        <span class="btn-text"> <h2>Bosh sahifaga qaytish</h2></span>
+        <div class="btn-glow"></div>
+        <!-- 1. Andijon Sog'inchi -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Andijon Farzandi</h2>
+                <p><b>Zahiriddin Muhammad Bobur</b> 1483-yil 14-fevralda Andijonda, Farg'ona ulusi hukmdori Umarshayx Mirzo oilasida tug'ilgan. 12 yoshida taxtga o'tirgan yosh Bobur murakkab siyosiy davrda vatanini himoya qilish va birlashtirish uchun kurashdi. Uning butun hayoti davomida ona vatani <b>Andijon</b> va Farg'ona vodiysiga bo'lgan sog'inchi uning she'riyatida eng og'riqli va go'zal mavzuga aylandi.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://trustbank.uz/upload/iblock/9c6/Bobur.jpg" alt="Andijon Mountains">
+            </div>
+        </div>
+
+        <div class="poetry-banner">
+            <h3>"Tole’ yo‘qi jonimg‘a balolig‘ bo‘ldi,<br>Har ishkni ayladim — xatolig‘ bo‘ldi.<br>O‘z yerin qo‘yib, Hind sori yuzlandim,<br>Yo rab, netayin — yuz qarolig‘ bo‘ldi."</h3>
+        </div>
+
+        <!-- 2. Boburnoma: Tarix Ko'zgusi -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>O'lmas "Boburnoma"</h2>
+                <p>Bobur nafaqat shoh, balki buyuk adib edi. Uning jahonga mashhur <b>"Boburnoma"</b> (Vaqoe) asari Markaziy Osiyo, Afg'oniston va Hindiston tarixini o'rganishda eng muhim manba hisoblanadi. Bu asarda u tabiat, geografiya, hayvonot olami va insonlar xarakterini shunchalik aniq tasvirlaganki, u bugun dunyoning 30 dan ortiq tillariga tarjima qilingan.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://bilimlar.uz/wp-content/uploads/2022/01/Zahriddin-Muhammad-Bobur-Gazallari-saralari-toplami.jpg" alt="Old Manuscripts">
+            </div>
+        </div>
+
+        <!-- 3. Buyuk Imperiya Asoschisi -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Boburiylar Saltanati</h2>
+                <p>1526-yilda Panipat jangidagi g'alabasidan so'ng Bobur Hindistonda <b>"Boburiylar saltanati"</b>ga (Buyuk Mo'g'ullar imperiyasi) asos soldi. Bu saltanat 300 yildan ortiq davom etib, dunyo me'morchiligining durdonasi bo'lgan <b>Tojmahal</b> kabi obidalar yaratilishiga zamin bo'ldi. U Hindistonda bog'dorchilik, obodonchilik va yangi davlat boshqaruv tizimini joriy qildi.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://i.natgeofe.com/n/8eba070d-14e5-4d07-8bab-9db774029063/93080_16x9.jpg?w=1200" alt="Taj Mahal India">
+            </div>
+        </div>
+
+        <!-- 4. Lirik Meros -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>G'azal va Ruboiylar</h2>
+                <p>Bobur lirik shoir sifatida o'zbek adabiyotida Navoiydan keyingi eng yuksak o'rinda turadi. Uning ruboiylari falsafiy chuqurligi va soddaligi bilan ajralib turadi. U vafotidan oldin <b>"Mubayyin"</b> va musiqashunoslikka doir asarlar ham yozib qoldirgan. Uning qabri Afg'onistonning Kobul shahrida joylashgan <b>"Bog'i Bobur"</b>da qad rostlab turibdi.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://assets.asaxiy.uz/product/items/desktop/eba0dc302bcd9a273f8bbb72be3a687b2022080117284590992N1JpOJhByR.jpg.webp" alt="Writing Quill and Ink">
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>BOBUR — VATAN SOG'INCHI BILAN YASHAGAN BUYUK SIYMO | 2026</p>
+    </footer>
+
+</body>
+</html>

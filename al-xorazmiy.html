@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Xorazmiy | Algoritm Asoschisi</title>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --neon-gold: #ffcc33;
+            --deep-space: #050a14;
+            --cyber-blue: #00d2ff;
+            --text-light: #e2e8f0;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--deep-space);
+            color: var(--text-light);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.7;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Section */
+        header {
+            height: 80vh;
+            background: linear-gradient(rgba(5, 10, 20, 0.9), rgba(5, 10, 20, 0.7)), 
+                        url('https://images.unsplash.com');
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 3px solid var(--neon-gold);
+        }
+
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 5rem;
+            color: var(--neon-gold);
+            text-shadow: 0 0 20px rgba(255, 204, 51, 0.5);
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            color: var(--cyber-blue);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 0 20px;
+        }
+
+        /* Content Rows */
+        .info-row {
+            display: flex;
+            align-items: center;
+            gap: 80px;
+            margin-bottom: 150px;
+            position: relative;
+        }
+
+        .info-row:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .info-text {
+            flex: 1;
+            z-index: 2;
+        }
+
+        .info-text h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--neon-gold);
+            margin-bottom: 30px;
+            border-left: 5px solid var(--cyber-blue);
+            padding-left: 20px;
+        }
+
+        .info-text p {
+            font-size: 1.2rem;
+            text-align: justify;
+            color: #b0b0b0;
+        }
+
+        .info-text b { color: #fff; border-bottom: 1px solid var(--neon-gold); }
+
+        .info-image {
+            flex: 1;
+            position: relative;
+        }
+
+        .info-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 40px 5px 40px 5px;
+            border: 2px solid var(--neon-gold);
+            box-shadow: 0 0 40px rgba(0, 210, 255, 0.2);
+            transition: 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .info-image:hover img {
+            transform: scale(1.05);
+            box-shadow: 0 0 60px rgba(255, 204, 51, 0.3);
+        }
+
+        /* Algoritm Block */
+        .algo-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 60px;
+            border-radius: 20px;
+            text-align: center;
+            margin: 100px 0;
+            border: 1px solid var(--cyber-blue);
+        }
+
+        .algo-box code {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            color: var(--cyber-blue);
+        }
+
+        footer {
+            text-align: center;
+            padding: 80px;
+            border-top: 1px solid var(--neon-gold);
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 4px;
+            background: #000;
+        }
+
+        @media (max-width: 1000px) {
+            .info-row, .info-row:nth-child(even) { flex-direction: column; text-align: center; gap: 40px; }
+            header h1 { font-size: 3rem; }
+            .info-image img { height: 350px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>AL-XORAZMIY</h1>
+        <p>Informatika va Algebra Otasi</p>
+    </header>
+
+    <div class="container">
+        <div class="pro-container">
+    <a href="index.html" class="elite-btn">
+        <div class="btn-bg"></div>
+        <span class="btn-icon">🏛️</span>
+        <span class="btn-text"> <h2>Bosh sahifaga qaytish</h2></span>
+        <div class="btn-glow"></div>
+
+        <!-- 1. Tavallud va Muhit -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Buyuk Daho Tavalludi</h2>
+                <p><b>Muhammad ibn Muso al-Xorazmiy</b> taxminan 783-yilda qadimiy va boy madaniyatga ega bo'lgan <b>Xorazm</b> vohasida dunyoga kelgan. U yoshligidan matematika va yulduzlar ilmigiga juda katta qiziqish ko'rsatgan. Keyinchalik u Bag'doddagi o'sha davrning "Akademiyasi" hisoblangan <b>"Baytul-hikma"</b> (Donishmandlar uyi)ga taklif etiladi va unga rahbarlik qiladi.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://www.norma.uz/img/53/53/38d5a5dfdaa5d946f989fecf6cc0.jpg" alt="Mathematics">
+            </div>
+        </div>
+
+        <!-- 2. Algebra Fanining Yaralishi -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Al-Jabr: Matematik Inqilob</h2>
+                <p>Xorazmiy dunyo tarixida birinchi bo'lib algebrani mustaqil fan darajasiga ko'tardi. Uning mashhur <b>"Al-Kitob al-muxtasar fi hisob al-jabr val-muqobala"</b> asari orqali matematika faniga "Algebra" nomi kirib kelgan. U tenglamalarni yechishning umumiy qoidalarini ishlab chiqdi va nol raqamidan foydalanishni tizimlashtirdi.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW_Sruyo5Vql6FLGFQd2_ecx4vyAsSUqu-hw&s" alt="Algebra Formula">
+            </div>
+        </div>
+
+        <div class="algo-box">
+            <p style="margin-bottom: 20px; letter-spacing: 3px;">DUNYONI O'ZGARTIRGAN ATAMA:</p>
+            <code>AL-XORAZMIY &rarr; ALGORITM</code>
+        </div>
+
+        <!-- 3. Algoritm va IT Asosi -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Raqamli Dunyo Me'mori</h2>
+                <p>Bugungi kunda biz ishlatayotgan barcha texnologiyalar — Google, Instagram, Sun'iy intellekt — barchasi <b>Algoritm</b> asosida ishlaydi. "Algoritm" so'zi olimning ismini lotinchalashtirilgan varianti (Algorithmus)dan olingan. U hind raqamlarini tartibga solib, o'nlik sanoq sistemasini dunyoga yoygan va hozirgi "arab raqamlari" deb ataluvchi tizimni shakllantirgan.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://www.olympic.uz/storage/uploads/news/a619861b1770f548e53d2a7237848068.jpg" alt="Coding Background">
+            </div>
+        </div>
+
+        <!-- 4. Astronomiya va Geografiya -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Xaritalar va Yulduzlar</h2>
+                <p>Xorazmiy nafaqat matematik, balki buyuk <b>geograf</b> ham edi. U dunyoning birinchi mukammal xaritalaridan birini yaratgan va 2400 dan ortiq geografik ob'ektlarning koordinatalarini aniqlagan. Uning astronomik jadvallari (zijlari) yuzlab yillar davomida kemachilar va sayyohlar uchun osmon jismlari orqali yo'l topishda asosiy manba bo'lib xizmat qilgan.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAQvmH-EMa4rwQF6PnoQqD2H9SvX-Cp7-wQQ&s" alt="Space Map">
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>XORAZMIY — ZAMONAVIY SIVILIZATSIYA ASOSCHISI | 2026</p>
+    </footer>
+
+</body>
+</html>

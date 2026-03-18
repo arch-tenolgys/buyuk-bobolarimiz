@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaloliddin Manguberdi | Vatan Qalqoni</title>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --warrior-red: #8b0000;
+            --steel: #2c3e50;
+            --gold: #d4af37;
+            --dark-bg: #0a0a0a;
+            --text-light: #f4f4f4;
+            
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.8;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Section */
+        header {
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(139, 0, 0, 0.4)), 
+                        url('https://images.unsplash.com');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 5px solid var(--gold);
+        }
+
+        header h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 5rem;
+            color: var(--gold);
+            text-shadow: 4px 4px 20px rgba(0,0,0,0.8);
+            letter-spacing: 10px;
+        }
+
+        header p {
+            font-size: 1.4rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: #fff;
+            margin-top: 20px;
+            font-weight: 700;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 0 40px;
+        }
+
+        /* Info Row */
+        .info-row {
+            display: flex;
+            align-items: center;
+            gap: 80px;
+            margin-bottom: 150px;
+        }
+
+        .info-row:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .info-text {
+            flex: 1.2;
+        }
+
+        .info-text h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 3rem;
+            color: var(--gold);
+            margin-bottom: 25px;
+            border-left: 6px solid var(--warrior-red);
+            padding-left: 20px;
+        }
+
+        .info-text p {
+            font-size: 1.25rem;
+            text-align: justify;
+            color: #d1d5db;
+        }
+
+        .info-text b { color: var(--gold); }
+
+        .info-image {
+            flex: 1;
+        }
+
+        .info-image img {
+            width: 100%;
+            height: 600px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 2px solid var(--gold);
+            box-shadow: 0 0 50px rgba(139, 0, 0, 0.4);
+            filter: grayscale(20%);
+            transition: 0.6s ease;
+        }
+
+        .info-image:hover img {
+            filter: grayscale(0%);
+            transform: scale(1.05);
+            box-shadow: 0 0 80px rgba(212, 175, 55, 0.5);
+        }
+
+        /* Battle Banner */
+        .battle-banner {
+            background: linear-gradient(90deg, #000, var(--warrior-red), #000);
+            padding: 80px 40px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 100px 0;
+            border: 1px solid var(--gold);
+        }
+
+        .battle-banner h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            color: var(--gold);
+            font-style: italic;
+        }
+
+        footer {
+            text-align: center;
+            padding: 80px;
+            background: #000;
+            color: var(--gold);
+            font-family: 'Cinzel', serif;
+            letter-spacing: 5px;
+            border-top: 2px solid var(--gold);
+        }
+
+        @media (max-width: 1000px) {
+            .info-row, .info-row:nth-child(even) { flex-direction: column; text-align: center; gap: 40px; }
+            header h1 { font-size: 2.5rem; }
+            .info-image img { height: 400px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MANGUBERDI</h1>
+        <p>Vatan Ozodligi Qalqoni</p>
+    </header>
+<div class="pro-container">
+    <a href="index.html" class="elite-btn">
+        <div class="btn-bg"></div>
+        <span class="btn-icon">🏛️</span>
+        <span class="btn-text"> <h2>Bosh sahifaga qaytish</h2></span>
+        <div class="btn-glow"></div>
+    </a>
+</div>
+
+    
+
+        <!-- 1. Shovazirning Tug'ilishi -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Jasur Shahzoda</h2>
+                <p><b>Jaloliddin Manguberdi</b> 1199-yilda Xorazmshohlar davlatida Sulton Muhammad oilasida dunyoga kelgan. U bolaligidanoq o'tkir aql-zakovat, kuch-quvvat va harbiy mahorat bilan ajralib turgan. "Manguberdi" laqabi unga burnidagi xoli — "mangu" borligi uchun berilgan bo'lib, u o'z xalqi orasida mardlik va yengilmaslik timsoliga aylangan.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://arboblar.uz/upload/people/k/1a26fbf31b1cb898a7d8ee5fa362b3e20426.jpg" alt="Warrior Sword">
+            </div>
+        </div>
+
+        <!-- 2. Mo'g'ullarga Qarshi Kurash -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Yengilmas Sarkarda</h2>
+                <p>Chingizxon boshchiligidagi mo'g'ul qo'shinlari O'rta Osiyoga bostirib kelganda, Jaloliddin ularga qarshi chiqishga jur'at etgan yagona sulton bo'ldi. U <b>Parvon</b> jangida mo'g'ullar ustidan birinchi yirik g'alabani qo'lga kiritdi. Uning har bir jangda ko'rsatgan jasorati dushmanlari qalbida ham hayrat, ham qo'rquv uyg'otgan.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://cdn.beta.qalampir.uz/uploads/Lm/f_CmsBtX6esN0praQhjU9fkJAwwf9nWK.jpg" alt="Ancient Battle Scene">
+            </div>
+        </div>
+
+        <div class="battle-banner">
+            <h3>"Bunday mard o'g'il otaga munosibdir!"</h3>
+            <p style="margin-top: 15px; color: #fff;">— Chingizxonning Jaloliddin haqidagi so'zlari</p>
+        </div>
+
+        <!-- 3. Sind Daryosidagi Jasorat -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Sind Daryosi Mo'jizasi</h2>
+                <p>1221-yilda Sind daryosi bo'yidagi mashhur jangda Jaloliddin dushman qurshovida qolganda, asir tushmaslik uchun otining jilovidan ushlab, <b>30 metrlik balandlikdan</b> daryoga sakradi. Bu jasoratni ko'rgan Chingizxon o'z o'g'illariga: "Ota o'g'il tuqsa, shunday tug'sin!" deb tan bergan.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl2IVZndWKrrvR6WYW8dv8I2XegZuNR4J0VA&s" alt="Fast River Flow">
+            </div>
+        </div>
+
+        <!-- 4. Abadiy Qahramon -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>O'lmas Jasorat</h2>
+                <p>Jaloliddin Manguberdi Hindiston, Eron va Iroq kabi hududlarda 11 yil davomida ozodlik kurashini davom ettirdi. U vatan ozodligi yo'lida qurbon bo'ldi, biroq uning nomi o'zbek xalqi uchun **vatanparvarlik va hurlik** ramzi bo'lib qoldi. Bugun O'zbekistonda uning sharafiga "Jaloliddin Manguberdi" ordeni ta'sis etilgan.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://www.gazeta.uz/media/img/2022/08/59CzUx16617679143317_l.jpg" alt="Statue of Hero">
+            </div>
+        </div>
+
+    </div>
+    
+
+    <footer>
+        <p></p>
+    </footer>
+    
+
+</body>
+</html>

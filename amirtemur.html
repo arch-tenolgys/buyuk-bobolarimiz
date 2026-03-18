@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    img
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amir Temur | Buyuk Sohibqiron</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark: #050505;
+            --accent: #1a1a1a;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--dark);
+            color: #fff;
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--dark); }
+        ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 10px; }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), 
+                        url('https://images.unsplash.com');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 6rem;
+            color: var(--gold);
+            letter-spacing: 10px;
+            text-shadow: 0 0 30px rgba(212, 175, 55, 0.5);
+            animation: fadeInDown 1.5s ease-out;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            letter-spacing: 5px;
+            margin-top: 20px;
+            text-transform: uppercase;
+            color: #ccc;
+            animation: fadeInUp 2s ease-out;
+        }
+
+        /* NAVIGATION */
+        nav {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            padding: 30px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+        }
+
+        .logo { font-family: 'Cinzel', serif; color: var(--gold); font-size: 1.5rem; font-weight: 900; }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover { color: var(--gold); text-shadow: 0 0 10px var(--gold); }
+
+        /* CONTENT SECTIONS */
+        .container { padding: 100px 10%; }
+
+        .section-title {
+            font-family: 'Cinzel', serif;
+            font-size: 3rem;
+            color: var(--gold);
+            margin-bottom: 50px;
+            text-align: center;
+            border-bottom: 2px solid var(--gold);
+            display: inline-block;
+            left: 50%; transform: translateX(-50%);
+            position: relative;
+        }
+
+        .pro-card {
+            background: var(--glass);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 20px;
+            padding: 50px;
+            backdrop-filter: blur(10px);
+            margin-bottom: 60px;
+            display: flex;
+            gap: 50px;
+            align-items: center;
+            transition: 0.5s;
+        }
+
+        .pro-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+
+        .pro-card img {
+            width: 400px;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 1px solid var(--gold);
+        }
+
+        .pro-card .info { flex: 1; }
+
+        .info h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .info p {
+            line-height: 1.8;
+            font-size: 1.1rem;
+            color: #ddd;
+            text-align: justify;
+        }
+
+        /* QUOTE SECTION */
+        .quote-box {
+            text-align: center;
+            padding: 100px 15%;
+            background: var(--accent);
+            margin: 100px 0;
+            border-top: 1px solid var(--gold);
+            border-bottom: 1px solid var(--gold);
+        }
+
+        .quote-box h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            font-style: italic;
+            color: var(--gold);
+        }
+
+        /* STATS GRID */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .stat-card {
+            background: var(--glass);
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .stat-card h4 { font-family: 'Cinzel', serif; color: var(--gold); font-size: 2rem; }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            border-top: 1px solid var(--gold);
+            background: #000;
+            color: var(--gold);
+            font-family: 'Cinzel', serif;
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 992px) {
+            .pro-card { flex-direction: column; text-align: center; }
+            .hero h1 { font-size: 3rem; }
+            .pro-card img { width: 100%; height: auto; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">TEMURIYLAR</div>
+        <div class="nav-links">
+            <a href="#biografiya">Biografiya</a>
+            <a href="#janglar">Janglar</a>
+            <a href="#ogitlar">O'gitlar</a>
+            <a href="#meros">Meros</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>AMIR TEMUR</h1>
+        <p>Kuch — Adolatdadir</p>
+    </section>
+
+    <div class="container">
+        
+        <!-- BIOGRAFIYA -->
+        <h2 class="section-title" id="biografiya">Sohibqiron Hayoti</h2>
+        <div class="pro-card">
+            <img src="https://uzbekistan.travel/storage/app/media/uploaded-files/temur.jpg" alt="Amir Temur Portreti">
+            <div class="info">
+                <h3>Buyuk Yo'lning Boshlanishi</h3>
+                <p>
+                    Amir Temur ibn Amir Tarag'ay 1336-yil 9-aprelda Kesh (hozirgi Shahrisabz) yaqinidagi Xo'ja Ilg'or qishlog'ida dunyoga kelgan. U barloslar urug'idan bo'lib, yoshligidan chavandozlik, ovchilik va harbiy san'at sirlarini mukammal egallagan. 
+                    <br><br>
+                    U o'z faoliyatini tarqoq davlatlarni birlashtirishdan boshladi va qisqa vaqt ichida Hindistondan O'rta dengizgacha, Kavkazdan Arabistongacha bo'lgan hududlarni o'z ichiga olgan qudratli <b>Temuriylar Saltanatiga</b> asos soldi.
+                </p>
+            </div>
+        </div>
+
+        <!-- STATS -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h4>27</h4>
+                <p>Birlashtirilgan Mamlakat</p>
+            </div>
+            <div class="stat-card">
+                <h4>35</h4>
+                <p>Yillik Hukmronlik</p>
+            </div>
+            <div class="stat-card">
+                <h4>0</h4>
+                <p>Mag'lubiyat</p>
+            </div>
+        </div>
+
+        <!-- QUOTE -->
+        <div class="quote-box" id="ogitlar">
+            <h2>"Adolat hamma narsadan ustundir. Kuch - adolatdadir!"</h2>
+            <p style="margin-top: 20px; color: #888;">— Amir Temur o'gitlaridan</p>
+        </div>
+
+        <!-- MEROS -->
+        <h2 class="section-title" id="meros">Abadiy Meros</h2>
+        <div class="pro-card" style="flex-direction: row-reverse;">
+            <img src="https://registon.uz/media/k2/items/cache/8b6e33345ac8d5ffd9cf0d107a7d9e9d_L.jpg" alt="Registon">
+            <div class="info">
+                <h3>Madaniyat va Me'morchilik</h3>
+                <p>
+                    Amir Temur nafaqat sarkarda, balki ilm-fan va san'atning eng buyuk homiysi bo'lgan. U Samarqandni jahonning sayqali darajasiga ko'tardi. Uning davrida yaratilgan "Temuriylar uslubi" me'morchilikda yangi davr ochdi. 
+                    <br><br>
+                    Registon ansambli, Bibixonim masjidi, Go'ri Amir maqbarasi va Shahrisabzdagi Oqsaroy kabi obidalar Sohibqironning buyukligidan dalolat beruvchi o'lmas asarlardir. "Temur tuzuklari" asari esa bugungi kunda ham davlat boshqaruvining mukammal namunasi hisoblanadi.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>AMIR TEMUR — MILLIY G'URURIMIZ | 2026</p>
+    </footer>
+
+</body>
+</html>

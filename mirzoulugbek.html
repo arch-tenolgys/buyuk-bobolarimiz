@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirzo Ulug'bek | Yulduzlar Sultoni</title>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --space-blue: #020c1b;
+            --star-gold: #ffcc33;
+            --nebula-purple: #1e1b4b;
+            --text-light: #f1f5f9;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--space-blue);
+            color: var(--text-light);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.8;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Section */
+        header {
+            height: 80vh;
+            background: linear-gradient(rgba(2, 12, 27, 0.85), rgba(2, 12, 27, 0.9)), 
+                        url('https://images.unsplash.com');
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 4px solid var(--star-gold);
+            position: relative;
+        }
+
+        header h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 5rem;
+            color: var(--star-gold);
+            text-shadow: 0 0 30px rgba(255, 204, 51, 0.5);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            color: #bdc3c7;
+            margin-top: 15px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 0 30px;
+        }
+
+        /* Info Row: Rasm + Ma'lumot */
+        .info-row {
+            display: flex;
+            align-items: center;
+            gap: 70px;
+            margin-bottom: 150px;
+        }
+
+        .info-row:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .info-text {
+            flex: 1.2;
+        }
+
+        .info-text h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--star-gold);
+            margin-bottom: 25px;
+            border-left: 5px solid var(--star-gold);
+            padding-left: 20px;
+        }
+
+        .info-text p {
+            font-size: 1.2rem;
+            text-align: justify;
+            color: #cbd5e1;
+        }
+
+        .info-text b { color: #fff; border-bottom: 1px solid var(--star-gold); }
+
+        .info-image {
+            flex: 1;
+        }
+
+        .info-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 2px solid var(--star-gold);
+            box-shadow: 0 0 50px rgba(255, 204, 51, 0.2);
+            transition: 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .info-image:hover img {
+            transform: scale(1.05) rotate(-1deg);
+            box-shadow: 0 0 70px rgba(255, 204, 51, 0.4);
+        }
+
+        /* Astronomy Badge */
+        .astronomy-banner {
+            background: linear-gradient(90deg, var(--nebula-purple), var(--space-blue));
+            padding: 60px;
+            border-radius: 30px;
+            text-align: center;
+            margin: 100px 0;
+            border: 1px solid var(--star-gold);
+        }
+
+        .astronomy-banner h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.2rem;
+            color: var(--star-gold);
+        }
+
+        footer {
+            text-align: center;
+            padding: 80px;
+            background: #000;
+            color: var(--star-gold);
+            font-family: 'Cinzel', serif;
+            letter-spacing: 4px;
+            border-top: 1px solid var(--star-gold);
+        }
+
+        @media (max-width: 1000px) {
+            .info-row, .info-row:nth-child(even) { flex-direction: column; text-align: center; gap: 40px; }
+            header h1 { font-size: 3rem; }
+            .info-image img { height: 350px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MIRZO ULUGBEK</h1>
+        <p>Sulton va Buyuk Astronom</p>
+    </header>
+
+    <div class="container">'
+    <div class="pro-container">
+    <a href="index.html" class="elite-btn">
+        <div class="btn-bg"></div>
+        <span class="btn-icon">🏛️</span>
+        <span class="btn-text"> <h2>Bosh sahifaga qaytish</h2></span>
+        <div class="btn-glow"></div>
+        
+
+        <!-- 1. Tavallud va Taxt -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Olim Shoh Tavalludi</h2>
+                <p><b>Mirzo Ulug'bek</b> (Muhammad Tarag'ay) 1394-yilda Amir Temurning "Besh yillik yurishi" paytida Eronning Sultoniya shahrida tug'ilgan. Sohibqironning suyukli nabirasi bo'lgan Ulug'bek yoshligidan ilm-fanga, ayniqsa <b>matematika va astronomiyaga</b> o'zgacha mehr qo'ydi. 1409-yilda u Movarounnahr hukmdori etib tayinlandi va Samarqandni jahon ilm-fan markaziga aylantirdi.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://oyina.uz/storage/generations/August2021/ZfHgdfd6jIxfgsyPMB4c.jpg" alt="Samarqand Sky">
+            </div>
+        </div>
+
+        <!-- 2. Samarqand Madrasasi -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Ilm Maskani: Madrasa</h2>
+                <p>Ulug'bek 1417-1420 yillarda Samarqandning <b>Registon</b> maydonida muhtasham madrasa qurdirdi. Bu yerda diniy ilmlar bilan bir qatorda matematika, geometriya va astronomiya fanlari chuqur o'rgatilgan. Olim podshohning o'zi ham talabalarga dars bergan. Uning mashhur g'oyasi: <b>"Ilm o'rganish har bir musulmon erkak va ayol uchun farzdir"</b>.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://avatars.mds.yandex.net/get-altay/16443717/2a0000019a5484889f9ee389fdb06a0a4b61/L_height" alt="Registon Madrasa">
+            </div>
+        </div>
+
+        <div class="astronomy-banner">
+            <h3>"Ziji Jadidi Ko'ragoniy — 1018 ta yulduzning aniq xaritasi"</h3>
+            <p style="color: #bdc3c7; margin-top: 10px;">O'rta asrlar astronomiyasining cho'qqisi</p>
+        </div>
+
+        <!-- 3. Observatoriya va Zij -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Samarqand Observatoriyasi</h2>
+                <p>Ulug'bek 1424-1429 yillarda Obirahmat anhori bo'yida dunyodagi eng noyob <b>Observatoriyani</b> qurdirdi. U yerdagi ulkan sekstant yordamida yulduzlar harakatini hayratlanarli aniqlikda o'lchadi. Uning <b>"Ziji jadidi Ko'ragoniy"</b> asari yuzlab yillar davomida Yevropa va Sharq astronomlari uchun asosiy qo'llanma bo'lib xizmat qildi.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Laser_Towards_Milky_Ways_Centre.jpg/1280px-Laser_Towards_Milky_Ways_Centre.jpg" alt="Astronomy Galaxy">
+            </div>
+        </div>
+
+        <!-- 4. Astronomik Aniqlik -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Daho Aniqigi</h2>
+                <p>Mirzo Ulug'bek astronomik yilning davomiyligini hisoblaganda zamonaviy hisob-kitoblardan atigi <b>1 daqiqa-yu 2 soniyaga</b> farq qilgan, xolos. Bu natijaga u hech qanday teleskopsiz, faqat matematik daho va ulkan sekstant yordamida erishgan. Bugungi kunda Oydagi kraterlardan biri va ko'plab ko'chalar uning sharafiga nomlangan.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://tryengineering.org/wp-content/uploads/bigstock-Telescope-For-Space-Exploratio-452435185_1024X684.png" alt="Space Science">
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>MIRZO ULUGBEK — SAMARQAND OSMONINING CHAROG'BONI | 2026</p>
+    </footer>
+
+</body>
+</html>

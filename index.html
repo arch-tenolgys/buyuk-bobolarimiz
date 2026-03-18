@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buyuk Ajdodlar | Milliy Ensiklopediya</title>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root { --gold: #d4af37; --dark: #050a14; --card: #0d1626; --text: #f1f5f9; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--dark); color: var(--text); font-family: 'Montserrat', sans-serif; scroll-behavior: smooth; }
+
+        /* Sidebar Navigation */
+        .sidebar {
+            position: fixed; left: 0; top: 0; width: 320px; height: 100vh;
+            background: var(--card); border-right: 2px solid var(--gold);
+            padding: 30px 15px; overflow-y: auto; z-index: 1000;
+        }
+        .sidebar h2 { font-family: 'Cinzel', serif; color: var(--gold); text-align: center; margin-bottom: 30px; border-bottom: 2px solid var(--gold); padding-bottom: 10px; }
+        .sidebar a {
+            display: block; padding: 12px 15px; color: var(--text); text-decoration: none;
+            margin-bottom: 8px; border-radius: 10px; transition: 0.3s; font-size: 0.9rem;
+        }
+        .sidebar a:hover { background: var(--gold); color: #000; transform: translateX(10px); font-weight: bold; }
+
+        /* Main Content */
+        main { margin-left: 340px; padding: 60px; }
+        .hero { text-align: center; margin-bottom: 100px; border-bottom: 1px solid rgba(212,175,55,0.2); padding-bottom: 50px; }
+        .hero h1 { font-family: 'Cinzel', serif; font-size: 4rem; color: var(--gold); }
+
+        /* Sections */
+        .section {
+            background: rgba(255,255,255,0.02); border-radius: 30px; padding: 50px;
+            margin-bottom: 150px; border: 1px solid rgba(212,175,55,0.1);
+        }
+        .section-header { display: flex; gap: 40px; align-items: flex-start; }
+        .main-photo { width: 400px; height: 550px; object-fit: cover; border-radius: 20px; border: 2px solid var(--gold); box-shadow: 0 20px 40px rgba(0,0,0,0.6); }
+        
+        .info { flex: 1; }
+        .info h2 { font-family: 'Cinzel', serif; font-size: 3rem; color: var(--gold); margin-bottom: 20px; }
+        .bio { font-size: 1.15rem; line-height: 1.9; text-align: justify; color: #cbd5e1; }
+        .bio b { color: var(--gold); }
+        
+        .legacy-box { background: rgba(212,175,55,0.05); padding: 25px; border-radius: 15px; margin-top: 30px; border-left: 5px solid var(--gold); }
+        .legacy-box h3 { color: var(--gold); margin-bottom: 10px; font-size: 1.3rem; }
+
+        footer { text-align: center; padding: 80px; color: var(--gold); border-top: 1px solid var(--gold); margin-left: 320px; }
+
+        @media (max-width: 1200px) { .sidebar { display: none; } main, footer { margin-left: 0; } .section-header { flex-direction: column; } .main-photo { width: 100%; height: 400px; } }
+    </style>
+</head>
+<body>
+
+<aside class="sidebar">
+    <h2>MUNDARIJA</h2>
+    <a href="amirtemur.html">1. Amir Temur</a>
+    <a href="Alishernavoiy.html">2. Alisher Navoiy</a>
+    <a href="imombuxoriy.html">3. Imom al-Buxoriy</a>
+    <a href="al-xorazmiy.html">4. Muhammad al-Xorazmiy</a>
+    <a href="beruniy.html">5. Abu Rayhon Beruniy</a>
+    <a href="ibnsino.html">6. Abu Ali ibn Sino</a>
+    <a href="mirzoulugbek.html">7. Mirzo Ulug'bek</a>
+    <a href="zmbobur.html">8. Z.M. Bobur</a>
+    <a href="attermizit.html">9. Abu Iso at-Termiziy</a>
+    <a href="jaloliddinmanguberdi.html">10. Jaloliddin Manguberdi</a>
+</aside>
+
+<main>
+    <div class="hero">
+        <h1>BUYUK AJDODLARIMIZ</h1>
+        <p style="letter-spacing: 5px; margin-top: 15px;">DUNYONI HAYRATGA SOLGAN DAHOLAR</p>
+    </div>
+
+    <!-- 1. AMIR TEMUR -->
+    <section class="section" id="temur">
+        <div class="section-header">
+            <img src="https://uzbekistan.travel/storage/app/media/uploaded-files/temur.jpg" class="main-photo" alt="Temur">
+            <div class="info">
+                <h2> <a href="amirtemur.html">Amir Temur</a></h2>
+                <div class="bio">
+                    <b>Sohibqiron Amir Temur (1336-1405)</b> — buyuk davlat arbobi va mohir sarkarda. U Markaziy Osiyoda markazlashgan qudratli davlat barpo etib, 27 ta mamlakatni birlashtirgan. Uning <b>"Kuch — adolatdadir"</b> tamoyili davlat boshqaruvining oltin qoidasiga aylangan. Temur davrida ilm-fan, madaniyat va me'morchilik mislsiz darajada yuksaldi. U dunyo tarixidagi eng yirik strateglardan biri hisoblanadi.
+                </div>
+                <div class="legacy-box">
+                    <h3>Ilmiy va Madaniy Meros:</h3>
+                    <p>• "Temur tuzuklari" — davlatni boshqarish bo'yicha mukammal qo'llanma.<br>• Samarqand, Shahrisabz va Turkistondagi buyuk obidalar asoschisi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ALISHER NAVOIY -->
+    <section class="section" id="navoiy">
+        <div class="section-header">
+            <img src="https://corp.uzairways.com/sites/default/files/inline-images/an.jpg" class="main-photo" alt="Navoiy">
+            <div class="info">
+                <h2> <a href="Alishernavoiy.html">Alisher Navoiy</a></h2>
+                <div class="bio">
+                    <b>Nizomiddin Mir Alisher Navoiy (1441-1501)</b> — o'zbek adabiy tilining asoschisi, buyuk mutafakkir va davlat arbobi. U turkiy tilda ijod qilish orqali o'zbek tilining boyligini butun dunyoga isbotlagan. Navoiy nafaqat shoir, balki Hirotda vazir bo'lib ishlab, ilm ahli va kambag'allarga homiylik qilgan buyuk saxovatpesha inson edi.
+                </div>
+                <div class="legacy-box">
+                    <h3>Asosiy Asarlari:</h3>
+                    <p>• "Xamsa" (besh doston) — jahon adabiyoti durdonasi.<br>• "Muhokamatul-lug'atayn" — tilshunoslik sohasidagi buyuk asar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. IMOM BUXORIY -->
+    <section class="section" id="buxoriy">
+        <div class="section-header">
+            <img src="https://old.allomalar.uz/media/images/galareya/%D0%90%D0%BB%D0%B8%D2%9B%D1%83%D0%BB%D0%BE%D0%B2_%D0%90._%D2%9A%D0%BE%D1%81%D0%B8%D0%BC%D0%BE%D0%B2_%D0%A5.%D0%91%D1%83%D1%85%D0%BE%D1%80%D0%B8%D0%B9.jpg" class="main-photo" alt="Buxoriy">
+            <div class="info">
+                <h2> <a href="imombuxoriy.html">Imom al-Buxoriy</a></h2>
+                <div class="bio">
+                    <b>Imom al-Buxoriy (810-870)</b> — Islom olamining eng mashhur muhaddisi. U 600 mingdan ortiq hadisni yod bilgan va ularni saralab, eng ishonchlilarini to'plagan. Uning <b>"Sahihul-Buxoriy"</b> kitobi islom dinida Qur'ondan keyingi eng mo'tabar manba hisoblanadi. U o'zining aniq ilmiy metodologiyasi bilan dunyo ilm-faniga katta ta'sir ko'rsatgan.
+                </div>
+                <div class="legacy-box">
+                    <h3>Shoh Asari:</h3>
+                    <p>• "Al-Jome' as-sahih" — 16 yil davomida to'plangan eng to'g'ri hadislar to'plami.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. AL-XORAZMIY -->
+    <section class="section" id="xorazmiy">
+        <div class="section-header">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxVPKamlOelEu-PToZJflAoEPdck-sCKvOeQ&s" class="main-photo" alt="Xorazmiy">
+            <div class="info">
+                <h2> <a href="al-xorazmiy.html">Al-Xorazmiy</a></h2>
+                <div class="bio">
+                    <b>Muhammad al-Xorazmiy (783-850)</b> — algebra fanining asoschisi. Zamonaviy kompyuter texnologiyalari va <b>Algoritm</b> tushunchasi aynan uning nomidan kelib chiqqan. U hind raqamlarini (nolni) dunyoga tanitgan va matematika tarixida yangi davr ochgan buyuk matematik va astronomdir.
+                </div>
+                <div class="legacy-box">
+                    <h3>Kashfiyoti:</h3>
+                    <p>• Algebra (Al-Jabr) faniga asos solish.<br>• Algoritm qoidalarini ishlab chiqish.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. BERUNIY -->
+    <section class="section" id="beruniy">
+        <div class="section-header">
+            <img src="https://oyina.uz/storage/generations/August2021/I39AzGkxGzJPq56VsgwA.jpg" class="main-photo" alt="Beruniy">
+            <div class="info">
+                <h2> <a href="beruniy.html">Abu Rayhon Beruniy</a></h2>
+                <div class="bio">
+                    <b>Beruniy (973-1048)</b> — o'rta asrlarning eng buyuk qomusiy olimi. U Yerning radiusini aniq o'lchagan va Amerika qit'asi mavjudligini 500 yil oldin ilmiy bashorat qilgan. Astronomiya, geodeziya va minerallogiya sohalarida inqilobiy kashfiyotlar qilgan.
+                </div>
+                <div class="legacy-box">
+                    <h3>Ilmiy Yutuqlari:</h3>
+                    <p>• Birinchi bo'lib Yerning globusini yaratish.<br>• 150 dan ortiq ilmiy asarlar muallifi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. IBN SINO -->
+    <section class="section" id="sino">
+        <div class="section-header">
+            <img src="https://bilimlar.uz/wp-content/uploads/2021/05/ibn-sino-abu-ali-ibn-sino-980-1037-3.jpg" class="main-photo" alt="Sino">
+            <div class="info">
+                <h2> <a href="ibnsino.html">Abu Ali ibn Sino</a></h2>
+                <div class="bio">
+                    <b>Ibn Sino (980-1037)</b> — tibbiyot fanining cho'qqisi. G'arbda Avitsenna nomi bilan tanilgan. Uning <b>"Tib qonunlari"</b> asari Yevropa universitetlarida salkam 600 yil asosiy darslik bo'lgan. U tabiblikdan tashqari falsafa va kimyo sohalarida ham daho bo'lgan.
+                </div>
+                <div class="legacy-box">
+                    <h3>Merosi:</h3>
+                    <p>• 450 dan ortiq asar yozgan.<br>• Tibbiyotda karantin va diagnostika asoschisi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. MIRZO ULUGBEK -->
+    <section class="section" id="ulugbek">
+        <div class="section-header">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRms_cWFdE3hBjAUyUAcWVhNa3t8Ebv62wO7w&s" class="main-photo" alt="Ulugbek">
+            <div class="info">
+                <h2> <a href="mirzoulugbek.html">Mirzo Ulug'bek</a></h2>
+                <div class="bio">
+                    <b>Mirzo Ulug'bek (1394-1449)</b> — buyuk astronom va davlat arbobi. U Samarqandda o'z davrining eng yirik observatoriyasini qurgan va 1018 ta yulduzning holatini aniq tasvirlagan jadvalni yaratgan. Olim shoh sifatida ilm-fanni hamma narsadan ustun qo'ygan.
+                </div>
+                <div class="legacy-box">
+                    <h3>Asosiy Yutug'i:</h3>
+                    <p>• "Ziji jadidi Ko'ragoniy" yulduzlar jadvali.<br>• Samarqandda buyuk madrasalar va akademiya qurdirgan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Z.M. BOBUR -->
+    <section class="section" id="bobur">
+        <div class="section-header">
+            <img src="https://trustbank.uz/upload/iblock/9c6/Bobur.jpg" class="main-photo" alt="Bobur">
+            <div class="info">
+                <h2> <a href="zmbobur.html">Zahiriddin Muhammad Bobur</a></h2>
+                <div class="bio">
+                    <b>Bobur (1483-1530)</b> — buyuk shoir, sarkarda va Boburiylar imperiyasi asoschisi. Uning <b>"Boburnoma"</b> asari jahon tarixidagi eng muhim memuar asarlardan biridir. Bobur Hindistonda ulkan saltanat qurib, san'at va madaniyatni yuksak cho'qqiga ko'tardi.
+                </div>
+                <div class="legacy-box">
+                    <h3>Adabiy Merosi:</h3>
+                    <p>• "Boburnoma" (Vaqoe).<br>• Lirik devonlar va o'zbek g'azalchiligining cho'qqisi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. AT-TERMIZIY -->
+    <section class="section" id="termiziy">
+        <div class="section-header">
+            <img src="https://cdn.beta.qalampir.uz/uploads/yD/s_PUDGboisJbyS6bnvslShoo1gCcrbPf.jpg" class="main-photo" alt="At-Termiziy">
+            <div class="info">
+                <h2> <a href="attermizit.html">At-Termiziy</a></h2>
+                <div class="bio">
+                    <b>At-Termiziy (taxminan 824–892 yillar) — soʻfiylik taʼlimoti va tasavvufning yirik vakili, "Al-Hakim" (dono) nomi bilan mashhur boʻlgan islom mutafakkiri. Termizda tugʻilib oʻsgan olim 80 dan ortiq ilmiy asarlar, jumladan, tasavvuf falsafasi boʻyicha "Hatm al-avliyo" (avliyolar muhrlanishi) asarini yozgan. Uning maʼnaviy merosi islom olamida chuqur hurmat qilinadi
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. JALOLIDDIN MANGUBERDI -->
+    <section class="section" id="manguberdi">
+        <div class="section-header">
+            <img src="https://xabar.uz/static/crop/1/6/736_736_95_1600746688.jpg" class="main-photo" alt="Manguberdi">
+            <div class="info">
+                <h2> <a href="jaloliddinmanguberdi.html">Jaloliddin Manguberdi</a></h2>
+                <div class="bio">
+                    <b>Manguberdi (1199-1231)</b> — milliy qahramon va jasur sarkarda. Mo'g'ullarga qarshi kurashgan mardona inson. Uning jasorati hatto Chingizxonni hayratga solgan. U vatan ozodligi yo'lida ko'rsatgan qahramonligi bilan mangulikka daxldordir.
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy;Buyuk bobolarimiz haqida ma'lumot va rasmlar. Barcha huqular himoyalangan. 2026</p>
+</footer>
+
+</body>
+</html>

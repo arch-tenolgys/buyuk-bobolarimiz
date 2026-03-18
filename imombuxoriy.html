@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imom al-Buxoriy | Muhaddislar Sultoni</title>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #b89146;
+            --light-bg: #fdfdfd;
+            --dark-blue: #0c1b33;
+            --text-color: #2c3e50;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            font-family: 'Lora', serif;
+            line-height: 1.8;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Section */
+        header {
+            height: 70vh;
+            background: linear-gradient(rgba(12, 27, 51, 0.8), rgba(12, 27, 51, 0.8)), 
+                        url('https://images.unsplash.com');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            border-bottom: 5px solid var(--gold);
+        }
+
+        header h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 4.5rem;
+            color: var(--gold);
+            text-shadow: 0 0 20px rgba(184, 145, 70, 0.4);
+        }
+
+        header p {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.2rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 0 20px;
+        }
+
+        /* Info Row: Rasm + Ma'lumot */
+        .info-row {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            margin-bottom: 120px;
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            border: 1px solid rgba(184, 145, 70, 0.1);
+        }
+
+        .info-row:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .info-text {
+            flex: 1;
+        }
+
+        .info-text h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            color: var(--dark-blue);
+            margin-bottom: 25px;
+            border-bottom: 3px solid var(--gold);
+            display: inline-block;
+        }
+
+        .info-text p {
+            font-size: 1.15rem;
+            text-align: justify;
+            color: #444;
+        }
+
+        .info-text b {
+            color: var(--gold);
+        }
+
+        .info-image {
+            flex: 1;
+        }
+
+        .info-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px rgba(12, 27, 51, 0.2);
+            border: 2px solid var(--gold);
+            transition: 0.5s;
+        }
+
+        .info-image img:hover {
+            transform: scale(1.03) rotate(1deg);
+        }
+
+        /* Quote Section */
+        .quote-section {
+            background: var(--dark-blue);
+            color: var(--gold);
+            padding: 80px 20px;
+            text-align: center;
+            margin: 100px 0;
+            border-top: 2px solid var(--gold);
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .quote-section blockquote {
+            font-size: 2rem;
+            font-style: italic;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            background: var(--dark-blue);
+            color: var(--gold);
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 2px;
+        }
+
+        @media (max-width: 1024px) {
+            .info-row, .info-row:nth-child(even) {
+                flex-direction: column;
+                text-align: center;
+            }
+            header h1 { font-size: 2.5rem; }
+            .info-image img { height: 350px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>IMOM AL-BUXORIY</h1>
+        <p>Muhaddislar Imomi va Sultoni</p>
+    </header>
+
+    <div class="container">
+        <div class="pro-container">
+    <a href="index.html" class="elite-btn">
+        <div class="btn-bg"></div>
+        <span class="btn-icon">🏛️</span>
+        <span class="btn-text"> <h2>Bosh sahifaga qaytish</h2></span>
+        <div class="btn-glow"></div>
+        
+
+        <!-- 1. Tavallud va Bolalik -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Bolalik Yillari</h2>
+                <p><b>Abu Abdulloh Muhammad ibn Ismoil al-Buxoriy</b> 810-yil 21-iyulda (hijriy 194-yil 13-shavvolda) muqaddas <b>Buxoro</b> shahrida tug'ilgan. U juda yoshligidan otasidan yetim qolgan va onasining tarbiyasida kamol topgan. Rivoyatlarga ko'ra, u bolaligida ko'zi ojiz bo'lib qolgan, ammo onasining tinimsiz duolari ijobat bo'lib, mo'jizaviy tarzda ko'rish qobiliyati qayta tiklangan.</p>
+                <p style="margin-top: 15px;">U 10 yoshidayoq hadis ilmini o'rganishni boshlagan va tengsiz xotirasi bilan hammani hayratga solgan.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://old.allomalar.uz/media/images/galareya/%D0%90%D0%BB%D0%B8%D2%9B%D1%83%D0%BB%D0%BE%D0%B2_%D0%90._%D2%9A%D0%BE%D1%81%D0%B8%D0%BC%D0%BE%D0%B2_%D0%A5.%D0%91%D1%83%D1%85%D0%BE%D1%80%D0%B8%D0%B9.jpg" alt="">
+            </div>
+        </div>
+
+        <!-- 2. Ilm Yo'lidagi Safarlar -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Ilmiy Safarlar</h2>
+                <p>Imom Buxoriy ilm izlab islom olamining deyarli barcha yirik markazlariga safar qilgan. U <b>Makka, Madina, Shom, Misr, Basra, Kufa va Bag'dod</b> kabi shaharlarda yashab, o'z davrining eng buyuk olimlaridan dars olgan. U jami 1000 dan ortiq ustozlardan hadis eshitgan.</p>
+                <p style="margin-top: 15px;">U hadislarni shunchaki yodlamay, ularning roviylari (aytuvchilari) tarixini, ishonchlilik darajasini ham chuqur tahlil qilgan. Shu sababli u <b>"Jarh va ta'dil"</b> (tanqid va saralash) ilmining asoschilaridan biri hisoblanadi.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://storage.kun.uz/source/uploads/20180508/50748748711.jpg" alt="Qadimiy qo'lyozmalar">
+            </div>
+        </div>
+
+        <div class="quote-section">
+            <blockquote>"Ilmdan boshqa najot yo'q va bo'lmagay."</blockquote>
+        </div>
+
+        <!-- 3. Sahihul Buxoriy -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Al-Jome' as-Sahih</h2>
+                <p>Uning eng buyuk asari <b>"Al-Jome' as-sahih"</b> (Ishonchli to'plam) bo'lib, olim uni 16 yil davomida yozgan. Buxoriy bu kitobga kiritiladigan har bir hadisdan oldin tahorat olib, ikki rakaat namoz o'qigan va Allohdan istixora qilgan.</p>
+                <p style="margin-top: 15px;">To'plamda 600 ming hadis orasidan saralab olingan <b>7275 ta</b> eng ishonchli hadis joy olgan. Bu asar Islom olamida Qur'oni Karimdan keyingi eng mo'tabar manba sifatida e'tirof etiladi.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://assets.asaxiy.uz/product/items/desktop/03fa2f7502f5f6b9169e67d17cbf51bb2022020915444156456P4blYn5p4k.png.webp" alt="Muqaddas kitob">
+            </div>
+        </div>
+
+        <!-- 4. Abadiy Meros -->
+        <div class="info-row">
+            <div class="info-text">
+                <h2>Abadiyatga Safar</h2>
+                <p>Buyuk muhaddis 870-yilda Samarqand yaqinidagi <b>Xartang</b> qishlog'ida vafot etadi. Bugungi kunda u yerda muhtasham Imom al-Buxoriy yodgorlik majmuasi qad rostlagan. Dunyoning barcha burchaklaridan musulmonlar va sayyohlar bu joyni ziyorat qilish uchun tashrif buyurishadi.</p>
+                <p style="margin-top: 15px;">Uning <b>"Al-Adab al-mufrad"</b>, "At-Tarix al-kabir" kabi asarlari ham islom ma'naviyatining oltin xazinasi sanaladi.</p>
+            </div>
+            <div class="info-image">
+                <img src="https://avatars.mds.yandex.net/get-altay/374295/2a0000015b20346cfc1eaed258bdcf345d18/L_height" alt="Samarqand majmuasi">
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>IMOM BUXORIY — MILLIY VA DINIY IFTIXORIMIZ | 2026</p>
+    </footer>
+<style>.pro-container {
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+    background: transparent;
+}
+
+.elite-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 45px;
+    color: #d4af37; /* Oltin rang */
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+    font-weight: 900;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(10px);
+}
+
+/* Tugma ichidagi nurli fon */
+.btn-bg {
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.2), transparent);
+    transition: 0.6s;
+}
+
+/* Neon effektli nur */
+.btn-glow {
+    position: absolute;
+    width: 10px; height: 10px;
+    background: #d4af37;
+    border-radius: 50%;
+    box-shadow: 0 0 50px 20px #d4af37;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+/* Effektlar - Hover (Sichqoncha borganda) */
+.elite-btn:hover {
+    color: #fff;
+    border-color: #d4af37;
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.3);
+}
+
+.elite-btn:hover .btn-bg {
+    left: 100%;
+}
+
+.elite-btn:hover .btn-glow {
+    opacity: 0.3;
+}
+
+.elite-btn:hover .btn-icon {
+    transform: rotateY(360deg);
+}
+
+.btn-icon {
+    font-size: 1.8rem;
+    transition: 0.8s;
+}
+
+/* Silliq sakrash uchun ID ulanishi */
+html {
+    scroll-behavior: smooth;
+}
+</style>
+</body>
+</html>
